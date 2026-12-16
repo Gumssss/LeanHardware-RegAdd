@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.csv -text whitespace=cr-at-eol
+**/Imported.lean whitespace=-blank-at-eof

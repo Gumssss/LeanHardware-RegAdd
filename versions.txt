@@ -1,0 +1,5 @@
+eeb562f8443da693dda0511b36f0bfd155055aa1
+Lean (version 4.29.0, arm64-apple-darwin24.6.0, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+Yosys 0.51+41 (git sha1 0c689091e, aarch64-apple-darwin23.5-clang++ 18.1.8 -fPIC -O3)
+Python 3.12.14
+Icarus Verilog version 13.0 (devel) (s20250103-26-gb0c57ab17)

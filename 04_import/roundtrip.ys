@@ -1,0 +1,17 @@
+read_json 04_import/export.json
+hierarchy -check -top reg_add
+check -assert
+write_verilog -noattr 04_import/roundtrip.v
+design -reset
+read_verilog 03_rtl/reg_add.v
+proc
+opt_clean
+rename reg_add gold
+read_verilog 04_import/roundtrip.v
+proc
+opt_clean
+rename reg_add gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple -seq 2
+equiv_status -assert

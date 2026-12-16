@@ -1,0 +1,4 @@
+'RegAdd.reset_wins' does not depend on any axioms
+'RegAdd.add_mod' depends on axioms: [propext]
+'RegAdd.handoff' depends on axioms: [propext, Quot.sound]
+'RegAdd.cycle_to_transaction' depends on axioms: [propext]

@@ -1,0 +1,23 @@
+name: Verify RegAdd
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned tools
+        run: bash scripts/setup.sh
+      - name: Check committed example and run proofs from source
+        run: |
+          shasum -a 256 -c sources.sha256
+          shasum -a 256 -c 02_spec/frozen.sha256
+          bash run.sh
+      - name: Compare all 519 cycles with the reference trace
+        run: |
+          cmp 06_trace/all.csv runs/reg_add.*/06_trace/all.csv
+          cat runs/reg_add.*/PASS.txt

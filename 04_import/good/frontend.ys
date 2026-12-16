@@ -1,0 +1,11 @@
+read_verilog -sv original.v
+hierarchy -check -top reg_add
+proc
+flatten
+memory_collect
+memory_map -keepdc
+pmuxtree
+opt_expr -keepdc
+opt_clean
+check -assert
+write_json -noscopeinfo import.rtlil.json

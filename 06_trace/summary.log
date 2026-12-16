@@ -1,0 +1,2 @@
+PASS: 7 demo + 512 exhaustive input triples
+Checked 519 post-edge outputs and 518 constrained pre-edge outputs.

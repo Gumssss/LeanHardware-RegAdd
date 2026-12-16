@@ -1,0 +1,130 @@
+{
+  "artifacts": {
+    "Imported.lean": "7d4808fd9c5cc0158059f5047341bd39829041caa89eec283df4306c25735f1a",
+    "Imported.olean": "6ebf1948f283989621148bde33450fcaf648b47bea7f23f9f1b99feef45cb3b0",
+    "frontend.log": "6184c8a6877fc690bdc9b9bd5d51da983589d75568127eae2d7be246e9b6b335",
+    "frontend.log.command.json": "e7bc7cee9334c3c7ec4cb46598cf2c6e6ec87b624de726041f24bd23c70bf360",
+    "frontend.ys": "b57aa8c2e98867bed17a81501eaeab272b484e7e795f94841d2a7fd468329190",
+    "import.rtlil.json": "9dcf101a5e66e6f608a1d2aa758773106a8ebbdab98c43159d2b62a1e89a8a1b",
+    "lean.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lean.log.command.json": "c44b85cd121eb6ab79a168dedd317ce9d6bf9c3dd917c186fc08d8bb74557377",
+    "original.v": "84cb17e5b05e5a6d410da68f511ddcab7fea2ba5f41df57446f85f5530ccfb89"
+  },
+  "choice_ranges": [],
+  "choices": [],
+  "implementation": "V2LeanImported.impl",
+  "implementation_sha256": "7d4808fd9c5cc0158059f5047341bd39829041caa89eec283df4306c25735f1a",
+  "importer_hashes": {
+    "__init__.py": "4a13af572293cd0222f7aaff0438f94a9ff0f19c7f47b3ea0f0eeb18e81dc74e",
+    "__main__.py": "3b87324c4739f9abacad994e3a409a800390232378c843b7c8c730e153ba303e",
+    "array_bounds.py": "7a8c6490aac4d3e5441c598213f9da8bd394455ff5626c78d7ba3c6c0da1e183",
+    "case.py": "f1a6ff48aab0272e4ce1f8969b410503747d8e4e8f9eb6f6353439e6bbc95151",
+    "checkproofs.py": "8efb5e8cfa91dd016e63330b0b4b3e51a999e8dc66004f5efeb0c411d3e91fc2",
+    "clocked.py": "9825f8349319de6af2f52abcd76d68518a68bf35d6e961582389844fb3ddc8bf",
+    "clocked_case.py": "a20b0f2cfc2951c64720a27b55ebac602b3f27a24bcdb045749a9fd12adbd3b4",
+    "dag.py": "f62b8b094121c5926227e9b77d3499da6a2c0eb485c60688d265b4ce65425fab",
+    "fourstate.py": "ec5cc933b34062a85b118824c1fde761f97d009d466201cece90d48382b9c104",
+    "fourstate_case.py": "ae58a14572b8e96a10544582ca4fb04b2e77b52c9e533519465d8f9b710aa511",
+    "fourstate_encoding.py": "be6c6ff0d35476a40b94befa7d29db950e344ea2e5e69d69942df851c31d157c",
+    "import_only.py": "8610438455275b9b1b03c4afb05b9362d5bb15ec9b6dfb09e03e1b94b631860d",
+    "import_refinement.py": "de0078a3ebe6e24c11a86889959629a6ffe3db67cf1c1f3eeff8a3fd4d02388a",
+    "importer.py": "fe52692055f63819185fd199c22d6cce27e6d74090d5357c825999fe1faf7ee8",
+    "jasper.py": "396bed2008004fbce27a61daf8af4b37a31bb547b7c7d9ca0f81d726b1c55fbd",
+    "lowering.py": "844c06b5bfee2462e7108fc18139611b76fcf3c3600d2555204d2bf9a5db78c3",
+    "memblock_compat.py": "2be6d0e35a23081406a42c057abe171c227d98f57bd1550609752d8448ccf3dc",
+    "memory_collisions.py": "52fa1317b0578e2f356002c134044734dc9b03f6e944c3312a0a11824af05c53",
+    "memorycheck.py": "e181cc656987443baf6637cc0016a3274f32436b34af4a2eeeee2c85119f9f2f",
+    "modelcheck.py": "28376837cf8f3dd442141a63e031ce4c22262f1ebb40b5f991b014685d7f59c2",
+    "native_memory.py": "38ad98f68a56b0b1f63e64fe8fde8c19fefb5b21a3997e5454bfc2f15d932a70",
+    "pipeline.py": "ddbbea656edda9edc898965ca8360184799e2db3ec0df86165f695a452e6cba7",
+    "read_unknowns.py": "ddf7d338df3754c478681962fc676d2b8d1300a9fa2ce500910ab6c22ab59ea1",
+    "resolved.py": "d5b39424b0bc8c49e70d2da3267f67939da768946797ae83b2bba4f04aaabb93",
+    "resolved_case.py": "15d36e597ab9f0cd706bc9dae9e0ef756f7fb814af4033ba5799016dce9d6a06",
+    "slang.py": "03efa6b9c20dbc66d718e16e9b4ebd21f123feb558298c361825e11a7702dff6",
+    "statecheck.py": "f1a2dbf341145e97eaca0f4f2c3a7382fef3d16c6c70c5218ef62aa57d1249a1",
+    "symbolic.py": "478c5aa257e7be9441b4c99b67ef6b4e1add8fc670fdddf99238e0c968f3d046",
+    "system.py": "8436719050037c713f93d4823a12c0dcbac793427263346c35604d077b5cf082",
+    "system_sec.py": "5cd69cf3dd5a8f98d54bdf95cd14a78413195c548851a828066c839d5f72f07d",
+    "system_transition.py": "fdf441adbac06dfb50485f8690f9cd034cda8b3d6ab628562a1fa31c6c6b681b",
+    "timed.py": "7dc7ba1880b6ffe67fc76ec14e82b2608f3efdeb4af7e5364932e6838ccc6cfd",
+    "timed_case.py": "ca2851f92300f11d4001c0efd996b00c7b1393398ff587208de4ad385ca2c411",
+    "unknowns.py": "b7d81e10f84ad305284926433cc5791e1e54d2f73d4ae73f567fd334fd70ff85",
+    "validate_case.py": "d84244b36129fd00fea5e20585a62e2ff4f95854061fc717336ea3762d984f95"
+  },
+  "jasper": false,
+  "kind": "symbolic",
+  "mode": "import_only",
+  "parameter_scope": "benchmark_defaults",
+  "parameters": {},
+  "port_order": [
+    "clk",
+    "rst",
+    "A",
+    "B",
+    "C"
+  ],
+  "ports": {
+    "A": {
+      "bits": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "direction": "input"
+    },
+    "B": {
+      "bits": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "direction": "input"
+    },
+    "C": {
+      "bits": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "direction": "output"
+    },
+    "clk": {
+      "bits": [
+        2
+      ],
+      "direction": "input"
+    },
+    "rst": {
+      "bits": [
+        3
+      ],
+      "direction": "input"
+    }
+  },
+  "roundtrip": false,
+  "slice_lowering": {
+    "status": "not_needed"
+  },
+  "source_sha256": "84cb17e5b05e5a6d410da68f511ddcab7fea2ba5f41df57446f85f5530ccfb89",
+  "states": [
+    {
+      "bits": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "cell": "$procdff$6",
+      "emit_init": false,
+      "init": 0,
+      "register": "r0",
+      "type": "$dff",
+      "width": 4
+    }
+  ],
+  "status": "import_pass",
+  "top": "reg_add"
+}
